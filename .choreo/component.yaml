@@ -1,0 +1,12 @@
+schemaVersion: 1.2
+
+endpoints:
+  - name: benchmark_service
+    displayName: Benchmark Service
+    service:
+      basePath: /
+      port: 6969
+    type: REST
+    networkVisibilities:
+      - Public
+    schemaFilePath: openapi.yaml
